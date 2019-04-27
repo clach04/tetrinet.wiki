@@ -10,6 +10,12 @@ Welcome to the tetrinet wiki!
 
 ### Windows
 
-  * http://atwin.sourceforge.net/
-  * BlockTrix
   * Original Tetrinet
+      * copies at http://www.tetrinet.us/
+      * https://harddrop.com/wiki/Tetrinet
+  * http://atwin.sourceforge.net/
+  * BlockTrix - https://web.archive.org/web/20041027010143/http://www.blocktrix.org/
+
+
+http://www.tnet2.org/
+http://tetrinet2.com/
